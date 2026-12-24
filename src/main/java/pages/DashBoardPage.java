@@ -40,11 +40,42 @@ public class DashBoardPage extends BaseClass{
 	@FindBy (xpath="//div[@class='relative font-semibold shrink-0']")
 	public WebElement dateBtn;
 	
+	@FindBy (xpath = "(//button[normalize-space(text()='Done')])[10]")
+	public WebElement doneBtn;
+	
 	@FindBy (xpath="//h2[contains(text(),'Quick Analyze with AI')]")
 	public WebElement bannerMsg;
 	
 	@FindBy (xpath = "//button[normalize-space()='Start Insight']")
 	public WebElement startInsightBtn; 
+	
+	@FindBy (xpath = "(//div[@class='flex items-center'])[1]")
+	public WebElement revenuetxt;
+	
+	@FindBy (xpath = "(//div[@class='recharts-wrapper'])[1]")
+	public WebElement revenueChart;
+	
+	@FindBy(xpath= "(//div[@class='flex items-center'])[2]")
+	public WebElement recivables;
+	
+	@FindBy(xpath="(//div[@class='recharts-wrapper'])[2]")
+	public WebElement recivablesChart;
+	
+	@FindBy (xpath = "(//div[@class='flex items-center'])[3]")
+	public WebElement paymentRecived;
+	
+	@FindBy (xpath ="(//div[@class='recharts-wrapper'])[3]")
+	public WebElement paymentRecivedChart;
+	
+	@FindBy (xpath = "(//div[@class='flex items-center'])[4]")
+	public WebElement netProfit;
+	
+	@FindBy (xpath = "(//div[@class='recharts-wrapper'])[4]")
+	public WebElement netProfitChart;
+	
+	@FindBy (xpath = "//select[@class='rounded-lg border-2 border-slate-500 bg-white p-1.5 py-1 text-xs text-slate-500 outline-none lg:p-2 lg:py-1.5 lg:text-sm']")
+	public WebElement timeFrameBtn;
+	
 	
 	public void dashBoardBTN() {
 		dashBoardBtn.click();

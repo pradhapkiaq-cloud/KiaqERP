@@ -33,7 +33,7 @@ public class TestRunner extends BaseClass {
 	@AfterClass
 	
 	public static void after() {
-		//quit(); 
+		quit(); 
 	}
 
 }
